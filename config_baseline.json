@@ -1,0 +1,50 @@
+{
+  "baselines": [
+    {
+      "version": 6,
+      "timestamp": "2026-08-06 15:22:19",
+      "description": "Agent系统初始化",
+      "config": {
+        "agents_initialized": true,
+        "timestamp": "2026-08-06T15:22:19.724114"
+      }
+    },
+    {
+      "version": 6,
+      "timestamp": "2026-08-06 15:41:06",
+      "description": "Agent系统初始化",
+      "config": {
+        "agents_initialized": true,
+        "timestamp": "2026-08-06T15:41:06.992785"
+      }
+    },
+    {
+      "version": 6,
+      "timestamp": "2026-08-06 15:57:05",
+      "description": "Agent系统初始化",
+      "config": {
+        "agents_initialized": true,
+        "timestamp": "2026-08-06T15:57:05.833364"
+      }
+    },
+    {
+      "version": 6,
+      "timestamp": "2026-08-06 21:43:54",
+      "description": "Agent系统初始化",
+      "config": {
+        "agents_initialized": true,
+        "timestamp": "2026-08-06T21:43:54.011789"
+      }
+    },
+    {
+      "version": 6,
+      "timestamp": "2026-08-06 21:50:17",
+      "description": "Agent系统初始化",
+      "config": {
+        "agents_initialized": true,
+        "timestamp": "2026-08-06T21:50:17.498381"
+      }
+    }
+  ],
+  "audit_log": []
+}

@@ -1,0 +1,294 @@
+{
+  "best_params": {
+    "DTE_MIN": 14,
+    "DTE_MAX": 180,
+    "WIN_RATE_MIN": 0.08,
+    "WIN_RATE_MAX": 0.25,
+    "STOP_LOSS": 3.0,
+    "PROFIT_TARGET": 0.5
+  },
+  "best_score": 49.7,
+  "best_trial": {
+    "params": {
+      "DTE_MIN": 14,
+      "DTE_MAX": 180,
+      "WIN_RATE_MIN": 0.08,
+      "WIN_RATE_MAX": 0.25,
+      "STOP_LOSS": 3.0,
+      "PROFIT_TARGET": 0.5
+    },
+    "total_trades": 10,
+    "win_rate": 1.0,
+    "annualized_return": 0.067365,
+    "sharpe_ratio": 0.372,
+    "max_drawdown": 0.1572,
+    "profit_factor": 6825.0044,
+    "avg_holding_days": 4.2,
+    "composite_score": 49.7,
+    "duration_seconds": 23.7
+  },
+  "total_trials": 100,
+  "total_duration_minutes": 39.3,
+  "top_10": [
+    {
+      "params": {
+        "DTE_MIN": 14,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.08,
+        "WIN_RATE_MAX": 0.25,
+        "STOP_LOSS": 3.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.7
+    },
+    {
+      "params": {
+        "DTE_MIN": 7,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.25,
+        "STOP_LOSS": 1.5,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.6
+    },
+    {
+      "params": {
+        "DTE_MIN": 3,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.35,
+        "STOP_LOSS": 1.5,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.8
+    },
+    {
+      "params": {
+        "DTE_MIN": 3,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.08,
+        "WIN_RATE_MAX": 0.25,
+        "STOP_LOSS": 2.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.5
+    },
+    {
+      "params": {
+        "DTE_MIN": 14,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.08,
+        "WIN_RATE_MAX": 0.35,
+        "STOP_LOSS": 2.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.7
+    },
+    {
+      "params": {
+        "DTE_MIN": 3,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.25,
+        "STOP_LOSS": 3.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.6
+    },
+    {
+      "params": {
+        "DTE_MIN": 7,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.25,
+        "STOP_LOSS": 2.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.3
+    },
+    {
+      "params": {
+        "DTE_MIN": 3,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.08,
+        "WIN_RATE_MAX": 0.45,
+        "STOP_LOSS": 1.5,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.5
+    },
+    {
+      "params": {
+        "DTE_MIN": 7,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.45,
+        "STOP_LOSS": 3.0,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.6
+    },
+    {
+      "params": {
+        "DTE_MIN": 3,
+        "DTE_MAX": 180,
+        "WIN_RATE_MIN": 0.05,
+        "WIN_RATE_MAX": 0.45,
+        "STOP_LOSS": 1.5,
+        "PROFIT_TARGET": 0.5
+      },
+      "total_trades": 10,
+      "win_rate": 1.0,
+      "annualized_return": 0.067365,
+      "sharpe_ratio": 0.372,
+      "max_drawdown": 0.1572,
+      "profit_factor": 6825.0044,
+      "avg_holding_days": 4.2,
+      "composite_score": 49.7,
+      "duration_seconds": 23.3
+    }
+  ],
+  "sensitivity": {
+    "DTE_MIN": {
+      "importance": 0.15,
+      "best_value": 7,
+      "score_range": 5.0,
+      "values": {
+        "3": 23.6,
+        "7": 28.6,
+        "14": 28.2
+      }
+    },
+    "DTE_MAX": {
+      "importance": 0.15,
+      "best_value": 180,
+      "score_range": 38.6,
+      "values": {
+        "60": 10.3,
+        "90": 13.7,
+        "180": 49.0
+      }
+    },
+    "WIN_RATE_MIN": {
+      "importance": 0.2,
+      "best_value": 0.03,
+      "score_range": 15.1,
+      "values": {
+        "0.03": 34.6,
+        "0.05": 25.2,
+        "0.08": 19.5
+      }
+    },
+    "WIN_RATE_MAX": {
+      "importance": 0.15,
+      "best_value": 0.45,
+      "score_range": 3.9,
+      "values": {
+        "0.25": 26.1,
+        "0.35": 24.8,
+        "0.45": 28.7
+      }
+    },
+    "STOP_LOSS": {
+      "importance": 0.2,
+      "best_value": 3.0,
+      "score_range": 12.6,
+      "values": {
+        "1.5": 25.5,
+        "2.0": 21.8,
+        "3.0": 34.3
+      }
+    },
+    "PROFIT_TARGET": {
+      "importance": 0.15,
+      "best_value": 0.5,
+      "score_range": 9.3,
+      "values": {
+        "0.3": 27.5,
+        "0.5": 30.4,
+        "0.7": 21.1
+      }
+    }
+  },
+  "recommended_config": {
+    "DTE_MIN": 14,
+    "DTE_MAX": 180,
+    "WIN_RATE_MIN": 0.08,
+    "WIN_RATE_MAX": 0.25,
+    "STOP_LOSS": 3.0,
+    "PROFIT_TARGET": 0.5
+  }
+}

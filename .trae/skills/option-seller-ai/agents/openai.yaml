@@ -1,0 +1,4 @@
+interface:
+  display_name: "期权卖方AI交易系统"
+  short_description: "期权卖方策略扫描、回测、风控、知识库、AI Agent监控"
+  default_prompt: "使用 $option-seller-ai 来进行期权卖方策略分析、回测、参数优化或系统监控。"

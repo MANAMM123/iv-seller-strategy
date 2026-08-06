@@ -1,0 +1,51 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ===== 敏感信息 =====
+.env
+.env.local
+.env.*.local
+
+# ===== 日志 =====
+*.log
+
+# ===== 数据缓存 =====
+*.pkl
+*.csv
+*.xlsx
+*.db
+*.sqlite
+cache/
+data/
+*.cache
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== TqSdk 运行缓存 =====
+.tq/
+trade_*.json
+positions_*.json
+
+# ===== 嵌入仓库/临时大文件 =====
+tqsdk-strategies/
+*.zip
+_screenshot*
