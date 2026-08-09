@@ -199,7 +199,7 @@ class RiskConfig:
     MAX_DELTA = 0.40                     # Delta 绝对值超限
     IV_COLLAPSE_PCT = -0.20              # IV 从开仓时下跌 20% → 逻辑止损
     MIN_DTE = 3                          # 最小持有 DTE
-    MAX_POSITIONS = 5                    # 最大并发持仓
+    MAX_POSITIONS = 10                   # 最大并发持仓（放宽到10个品种）
     MAX_MARGIN_USAGE = 0.60              # 最大保证金占用率
     MAX_SINGLE_POSITION_PCT = 0.15       # 单品种最大保证金占比
 
@@ -308,6 +308,10 @@ class PositionManager:
             （wait_update 唯一调用点集中在天勤主循环线程）
           - executor 后台循环已持续 wait_update，Position 数据已是最新
 
+        修复（2026-08-07）：加入天勤端全持仓反向扫描
+          - 之前只做了"本地→天勤"单向检查，漏掉了天勤端新增持仓
+          - 现在会扫描所有已订阅品种的期权链，发现未监控持仓
+
         Returns:
             同步结果统计 {"local_only": [], "tqsdk_only": [], "synced": []}
         """
@@ -347,6 +351,54 @@ class PositionManager:
                 pos.log_event(f"同步修复：天勤端 pos=0，本地标记已平仓", "WARNING")
             else:
                 result["synced"].append(pos.symbol)
+
+        # 2. 反向扫描：从天勤端发现本地未监控的持仓
+        #    扫描所有已发现的期权合约（通过 discover_main_futures 逻辑）
+        try:
+            from short_option_scanner import discover_main_futures, MAX_OPTIONS_PER_UNDERLYING
+            _futures, _und_opts = discover_main_futures(self.api)
+            all_opt_symbols = []
+            for _und, _opts in _und_opts.items():
+                all_opt_symbols.extend(_opts[:MAX_OPTIONS_PER_UNDERLYING])
+
+            local_symbols = set(self.positions.keys())
+            scanned = 0
+            for sym in all_opt_symbols:
+                scanned += 1
+                try:
+                    tq_pos = self.api.get_position(sym)
+                    tq_net = (getattr(tq_pos, "pos_long", 0) or 0) + (getattr(tq_pos, "pos_short", 0) or 0)
+                    if tq_net == 0:
+                        continue
+
+                    # 有持仓！检查本地是否存在
+                    _local_key = None
+                    for pid, pos in self.positions.items():
+                        if pos.symbol == sym:
+                            _local_key = pid
+                            break
+
+                    if _local_key is None:
+                        result["tqsdk_only"].append(sym)
+                        pos_long = getattr(tq_pos, "pos_long", 0) or 0
+                        pos_short = getattr(tq_pos, "pos_short", 0) or 0
+                        q = self.api.get_quote(sym)
+                        log.warning(
+                            f"[反扫发现] 天勤有但本地无: {sym} "
+                            f"L={pos_long} S={pos_short} margin={getattr(tq_pos, 'margin', 0):.0f} "
+                            f"underlying={getattr(q, 'underlying_symbol', '?')} "
+                            f"last={getattr(q, 'last_price', 0):.1f} OI={getattr(q, 'open_interest', 0)}"
+                        )
+                except Exception:
+                    pass
+
+            if result["tqsdk_only"]:
+                log.warning(f"[反扫发现] 天勤端有 {len(result['tqsdk_only'])} 个未监控持仓: {result['tqsdk_only']}")
+                # 注意：不自动创建 Position 对象（缺少开仓价格等关键信息）
+                # 这些持仓需要手动处理，或由策略下次 create_position 时纳入管理
+            log.info(f"反向扫描完成: 扫描 {scanned} 个期权合约, 发现 {len(result['tqsdk_only'])} 个未监控持仓")
+        except Exception as e:
+            log.warning(f"反向扫描失败（不影响核心功能）: {e}")
 
         self._save()
 

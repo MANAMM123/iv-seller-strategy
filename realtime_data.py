@@ -1,11 +1,23 @@
 """
 实时数据引擎（天勤 TqSdk 原生实时流）
 ====================================
-依据：天勤官方文档
+依据：tqsdk-official-strategies SKILL.md + 天勤官方文档
   - t30: https://doc.shinnytech.com/tqsdk/latest/demo/base.html#t30  (get_kline_serial)
   - t55: https://doc.shinnytech.com/tqsdk/latest/demo/base.html#t55  (query_quotes)
-  - OPTION_GREEKS: 天勤期权 Greeks 一次性计算
-  - OPTION_IMPV:   天勤期权隐含波动率一次性计算
+  - OPTION_GREEKS: 天勤期权 Greeks 一次性计算（from tqsdk.ta）
+  - OPTION_IMPV:   天勤期权隐含波动率一次性计算（from tqsdk.ta）
+
+线程安全边界（重要）：
+  本模块在**独立后台线程**中创建并独占一个 TqApi 实例（仅用于行情订阅，不绑定交易账户）。
+  wait_update 仅在 _run_once 内调用，严禁外部线程直接引用 self.api。
+  跨线程数据分发：_update_callback 内通过 engine._lock 保护的 dict 拷贝行情快照，
+  外部线程调用 engine.get_quote() / engine.get_greeks() 读取时拿到的是拷贝副本，
+  不直接暴露 TqSdk 的实时引用（Quote/KlineSeries 等）。
+
+与 trade_executor.py 的关系：
+  - 两个模块各有独立 TqApi + 独立后台线程
+  - 互不共享 TqApi 实例，互不调用对方的 wait_update
+  - 数据一致性通过 PositionManager（lifecycle.py）统一维护
 
 功能：
   1. 实时行情流式推送（TqApi wait_update 循环）
@@ -19,8 +31,8 @@
   engine = RealTimeDataEngine()
   engine.start()                    # 启动流式数据
   engine.subscribe(["SHFE.fu2609"])  # 订阅合约
-  quote = engine.get_quote("SHFE.fu2609")  # 获取最新报价
-  greeks = engine.get_greeks("SHFE.fu2609C4200")  # 获取实时 Greeks
+  quote = engine.get_quote("SHFE.fu2609")  # 获取最新报价（dict 副本，线程安全）
+  greeks = engine.get_greeks("SHFE.fu2609C4200")  # 获取实时 Greeks（dict 副本）
   engine.stop()                     # 停止
 """
 

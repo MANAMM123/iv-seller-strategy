@@ -161,18 +161,18 @@ def run_scan() -> list:
         compute_price_limit_stress,
         rank_and_display,
     )
-    from tqsdk import TqApi, TqAuth
+    from tqsdk import TqApi, TqAuth, TqKq
     from openvlab_data import enrich_candidate, clear_cache as ov_clear_cache
 
     log.info("=" * 60)
-    log.info("期权卖方扫描器 — 集成模式")
+    log.info("期权卖方扫描器 — 集成模式 (TqKq 账户)")
     log.info(f"筛选条件: 胜率 {WIN_RATE_MIN*100:.0f}%-{WIN_RATE_MAX*100:.0f}%, DTE {DTE_MIN}-{DTE_MAX}天")
     log.info("=" * 60)
 
     log_dir = r"C:\Users\Administrator\.tqsdk\logs"
     os.makedirs(log_dir, exist_ok=True)
 
-    api = TqApi(auth=TqAuth(TQ_USER, TQ_PASS))
+    api = TqApi(account=TqKq(), auth=TqAuth(TQ_USER, TQ_PASS))
 
     try:
         # Step 1: 全市场发现

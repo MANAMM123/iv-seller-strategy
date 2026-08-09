@@ -34,6 +34,8 @@ from collections import deque
 
 from dotenv import load_dotenv
 
+from lifecycle import RiskConfig
+
 log = logging.getLogger("Agents")
 if not log.handlers:
     _h = logging.StreamHandler()
@@ -263,16 +265,17 @@ class PatrolAgent:
                     requires_human=True,
                 ))
 
-        # 持仓数过多
-        if len(active) >= 4:
+        # 持仓数过多预警（从 RiskConfig 动态读取上限）
+        max_positions = RiskConfig.MAX_POSITIONS
+        if len(active) >= max_positions:
             reports.append(ActionReport(
                 agent_name=self.name,
                 severity=Severity.WARNING,
                 action_type=ActionType.ALERT,
                 title=f"持仓数预警: {len(active)}个活跃持仓",
-                description=f"当前活跃持仓数={len(active)}，接近上限",
+                description=f"当前活跃持仓数={len(active)}，已达上限{max_positions}",
                 suggested_action="减少新开仓，等待现有持仓到期或止盈",
-                related_data={"active_count": len(active)},
+                related_data={"active_count": len(active), "max_positions": max_positions},
             ))
 
         return reports

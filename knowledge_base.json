@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-08-06 23:22:17",
-  "total_records": 335,
+  "updated_at": "2026-08-07 22:45:27",
+  "total_records": 492,
   "records": [
     {
       "record_id": "MarketRegime_1785598383603",
@@ -6670,6 +6670,2975 @@
         "put_count": 0,
         "by_underlying": {
           "SHFE.fu2609": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537654",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537655",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786031537656",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "AgentInsight_1786031537665",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 22:20:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 22:20:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "AgentInsight_1786031537665",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 22:50:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 22:50:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "AgentInsight_1786031537665",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 23:20:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 23:20:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "AgentInsight_1786031537665",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 23:50:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-06 23:50:17\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "PerfSnapshot_1786031537677",
+      "record_type": "PerfSnapshot",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "绩效快照: 总交易=0, 胜率=0.0%, 夏普=0.00",
+      "details": {
+        "total_trades": 0,
+        "win_rate": 0,
+        "total_pnl": 0,
+        "avg_pnl": 0,
+        "max_pnl": 0,
+        "min_pnl": 0,
+        "profit_factor": 0,
+        "avg_holding_days": 0,
+        "avg_entry_dte": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 0
+      },
+      "tags": [
+        "PERFORMANCE"
+      ],
+      "source": "PerformanceAnalytics"
+    },
+    {
+      "record_id": "MarketRegime_1786031537685",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-06 23:52:17",
+      "summary": "市场状态: 持仓4个, CALL=4 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 4,
+        "call_count": 4,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "MarketRegime_1786108067079",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 21:07:47",
+      "summary": "市场状态: 持仓4个, CALL=4 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 4,
+        "call_count": 4,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786108194798",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "AgentInsight_1786108194808",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-07 21:07:54\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 4个活跃持仓\n时间: 2026-08-07 21:07:54\n级别: WARNING\n详情: 当前活跃持仓数=4，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "PerfSnapshot_1786108194818",
+      "record_type": "PerfSnapshot",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "绩效快照: 总交易=0, 胜率=0.0%, 夏普=0.00",
+      "details": {
+        "total_trades": 0,
+        "win_rate": 0,
+        "total_pnl": 0,
+        "avg_pnl": 0,
+        "max_pnl": 0,
+        "min_pnl": 0,
+        "profit_factor": 0,
+        "avg_holding_days": 0,
+        "avg_entry_dte": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 0
+      },
+      "tags": [
+        "PERFORMANCE"
+      ],
+      "source": "PerformanceAnalytics"
+    },
+    {
+      "record_id": "MarketRegime_1786108194825",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 21:09:54",
+      "summary": "市场状态: 持仓4个, CALL=4 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 4,
+        "call_count": 4,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "MarketRegime_1786113141577",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 22:32:21",
+      "summary": "市场状态: 持仓15个, CALL=15 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 15,
+        "call_count": 15,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4,
+          "DCE.y2611": 4,
+          "DCE.jm2610": 3,
+          "DCE.eg2610": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同标的持仓过多: DCE.y2611 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.y2611 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同标的持仓过多: DCE.jm2610 (3 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.jm2610 (3 个, 上限 2)",
+        "current_value": 3,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同标的持仓过多: DCE.eg2610 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.eg2610 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同板块持仓过多: 化工 (8 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 化工 (8 个, 上限 3)",
+        "current_value": 8,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同方向持仓过多: SELL (9 个, 上限 4)",
+      "details": {
+        "category": "CONCENTRATION_DIRECTION",
+        "level": "WARNING",
+        "message": "同方向持仓过多: SELL (9 个, 上限 4)",
+        "current_value": 9,
+        "threshold": 4,
+        "suggestion": "考虑增加反向持仓做对冲，如卖出认沽期权"
+      },
+      "tags": [
+        "CONCENTRATION_DIRECTION",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "同方向持仓过多: BUY (6 个, 上限 4)",
+      "details": {
+        "category": "CONCENTRATION_DIRECTION",
+        "level": "WARNING",
+        "message": "同方向持仓过多: BUY (6 个, 上限 4)",
+        "current_value": 6,
+        "threshold": 4,
+        "suggestion": "考虑增加反向持仓做对冲，如卖出认沽期权"
+      },
+      "tags": [
+        "CONCENTRATION_DIRECTION",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8700: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8700: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8200: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8200: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1260: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1260: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1300: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1300: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-P-1180: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-P-1180: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4550: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4550: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113264741",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4650: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4650: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "AgentInsight_1786113264752",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 15个活跃持仓\n时间: 2026-08-07 22:32:24\n级别: WARNING\n详情: 当前活跃持仓数=15，接近上限\n建议: 减少新开仓，等待",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 15个活跃持仓\n时间: 2026-08-07 22:32:24\n级别: WARNING\n详情: 当前活跃持仓数=15，接近上限\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "PerfSnapshot_1786113264768",
+      "record_type": "PerfSnapshot",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "绩效快照: 总交易=0, 胜率=0.0%, 夏普=0.00",
+      "details": {
+        "total_trades": 0,
+        "win_rate": 0,
+        "total_pnl": 0,
+        "avg_pnl": 0,
+        "max_pnl": 0,
+        "min_pnl": 0,
+        "profit_factor": 0,
+        "avg_holding_days": 0,
+        "avg_entry_dte": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 0
+      },
+      "tags": [
+        "PERFORMANCE"
+      ],
+      "source": "PerformanceAnalytics"
+    },
+    {
+      "record_id": "MarketRegime_1786113264781",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 22:34:24",
+      "summary": "市场状态: 持仓15个, CALL=15 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 15,
+        "call_count": 15,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4,
+          "DCE.y2611": 4,
+          "DCE.jm2610": 3,
+          "DCE.eg2610": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "MarketRegime_1786113799254",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 22:43:19",
+      "summary": "市场状态: 持仓15个, CALL=15 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 15,
+        "call_count": 15,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4,
+          "DCE.y2611": 4,
+          "DCE.jm2610": 3,
+          "DCE.eg2610": 4
+        },
+        "daily_pnl": 0.0
+      },
+      "tags": [
+        "MARKET_REGIME"
+      ],
+      "source": "PositionManager"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: SHFE.fu2609 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同标的持仓过多: DCE.y2611 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.y2611 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同标的持仓过多: DCE.jm2610 (3 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.jm2610 (3 个, 上限 2)",
+        "current_value": 3,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同标的持仓过多: DCE.eg2610 (4 个, 上限 2)",
+      "details": {
+        "category": "CONCENTRATION_UNDERLYING",
+        "level": "WARNING",
+        "message": "同标的持仓过多: DCE.eg2610 (4 个, 上限 2)",
+        "current_value": 4,
+        "threshold": 2,
+        "suggestion": "减少同标的期权合约，避免单品种风险集中"
+      },
+      "tags": [
+        "CONCENTRATION_UNDERLYING",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同板块持仓过多: 能源 (4 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 能源 (4 个, 上限 3)",
+        "current_value": 4,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同板块持仓过多: 化工 (8 个, 上限 3)",
+      "details": {
+        "category": "CONCENTRATION_SECTOR",
+        "level": "WARNING",
+        "message": "同板块持仓过多: 化工 (8 个, 上限 3)",
+        "current_value": 8,
+        "threshold": 3,
+        "suggestion": "分散到不同板块品种，降低板块系统性风险"
+      },
+      "tags": [
+        "CONCENTRATION_SECTOR",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同方向持仓过多: SELL (9 个, 上限 4)",
+      "details": {
+        "category": "CONCENTRATION_DIRECTION",
+        "level": "WARNING",
+        "message": "同方向持仓过多: SELL (9 个, 上限 4)",
+        "current_value": 9,
+        "threshold": 4,
+        "suggestion": "考虑增加反向持仓做对冲，如卖出认沽期权"
+      },
+      "tags": [
+        "CONCENTRATION_DIRECTION",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "同方向持仓过多: BUY (6 个, 上限 4)",
+      "details": {
+        "category": "CONCENTRATION_DIRECTION",
+        "level": "WARNING",
+        "message": "同方向持仓过多: BUY (6 个, 上限 4)",
+        "current_value": 6,
+        "threshold": 4,
+        "suggestion": "考虑增加反向持仓做对冲，如卖出认沽期权"
+      },
+      "tags": [
+        "CONCENTRATION_DIRECTION",
+        "WARNING"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+      "details": {
+        "category": "GREEKS_THETA",
+        "level": "INFO",
+        "message": "总 Theta 偏低: +0.00/天 (最低 10.0)，时间价值收益不足",
+        "current_value": 0.0,
+        "threshold": 10.0,
+        "suggestion": "考虑增加近月期权持仓以提升 Theta 收益"
+      },
+      "tags": [
+        "GREEKS_THETA",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3900: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C3950: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4000: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — SHFE.fu2609C4050: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8700: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-C-8700: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8200: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8200: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.y2611-MS-P-8400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1260: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1260: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1300: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-C-1300: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-P-1180: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.jm2610-P-1180: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4500: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4550: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4550: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-P-4400: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "RiskEvent_1786113927114",
+      "record_type": "RiskEvent",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4650: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+      "details": {
+        "category": "CONFLICT",
+        "level": "INFO",
+        "message": "规则冲突: PROFIT_TARGET vs TIME_STOP — DCE.eg2610-C-4650: 距到期仅 0 天，Theta 衰减可能同时触发止盈和时间止损",
+        "current_value": 0.0,
+        "threshold": 0.0,
+        "suggestion": "建议设置时间止损优先级高于止盈，或到期前主动平仓"
+      },
+      "tags": [
+        "CONFLICT",
+        "INFO"
+      ],
+      "source": "RiskControlMatrix"
+    },
+    {
+      "record_id": "AgentInsight_1786113927123",
+      "record_type": "AgentInsight",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "巡检: ⚠️ [PatrolAgent] 持仓数预警: 15个活跃持仓\n时间: 2026-08-07 22:43:27\n级别: WARNING\n详情: 当前活跃持仓数=15，已达上限10\n建议: 减少新开仓，",
+      "details": {
+        "report": "⚠️ [PatrolAgent] 持仓数预警: 15个活跃持仓\n时间: 2026-08-07 22:43:27\n级别: WARNING\n详情: 当前活跃持仓数=15，已达上限10\n建议: 减少新开仓，等待现有持仓到期或止盈"
+      },
+      "tags": [
+        "PATROL"
+      ],
+      "source": "PatrolAgent"
+    },
+    {
+      "record_id": "PerfSnapshot_1786113927134",
+      "record_type": "PerfSnapshot",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "绩效快照: 总交易=0, 胜率=0.0%, 夏普=0.00",
+      "details": {
+        "total_trades": 0,
+        "win_rate": 0,
+        "total_pnl": 0,
+        "avg_pnl": 0,
+        "max_pnl": 0,
+        "min_pnl": 0,
+        "profit_factor": 0,
+        "avg_holding_days": 0,
+        "avg_entry_dte": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 0
+      },
+      "tags": [
+        "PERFORMANCE"
+      ],
+      "source": "PerformanceAnalytics"
+    },
+    {
+      "record_id": "MarketRegime_1786113927143",
+      "record_type": "MarketRegime",
+      "timestamp": "2026-08-07 22:45:27",
+      "summary": "市场状态: 持仓15个, CALL=15 PUT=0, 日盈亏=+0.00",
+      "details": {
+        "total_positions": 15,
+        "call_count": 15,
+        "put_count": 0,
+        "by_underlying": {
+          "SHFE.fu2609": 4,
+          "DCE.y2611": 4,
+          "DCE.jm2610": 3,
+          "DCE.eg2610": 4
         },
         "daily_pnl": 0.0
       },

@@ -1,10 +1,24 @@
 """
 交易执行引擎 — 信号到自动开平仓的完整链路
 =========================================
-依据：天勤官方文档
+依据：tqsdk-official-strategies SKILL.md + 天勤官方文档
   - insert_order: 原生下单接口
+  - TargetPosTask: 目标净持仓管理器（优先于 insert_order）
   - wait_update: 事件循环驱动
   - get_quote: 实时行情获取
+
+线程安全边界（重要）：
+  本模块在**独立后台线程**中创建并独占一个 TqApi 实例。
+  TqSdk 要求：每个线程独占一个 TqApi，wait_update 仅在本线程调用。
+  严禁跨线程共享 TqApi / Quote / K线序列 / Account 等实时引用。
+  跨线程通信通过 queue.Queue 或 threading.Event，对象仅限基本数据类型。
+
+架构决策：
+  - 独立下单连接 vs 数据订阅连接：分开 → 互不干扰、故障隔离
+  - TargetPosTask 占比 ~60%，insert_order 保留用于网格/价差/期权组合
+
+三级降级连接链（_try_connect）：
+  SIMNOW TqCtp → TqKq 快期模拟 → TqSim 本地模拟
 
 功能：
   1. 自动检测进场信号 → 风控校验 → 下单
@@ -311,31 +325,46 @@ class TradeExecutor:
     # 主循环
     # ------------------------------------------------------------------
     def _run_loop(self):
-        """执行引擎主循环"""
+        """执行引擎主循环
+
+        依据：tqsdk-official-strategies SKILL.md 第 4 章
+        - 每个线程独占一个 TqApi 实例，wait_update 仅在本线程调用
+        - 连接失败时指数退避重连，避免 tight loop
+        """
         retry_delay = 1.0
         max_retry_delay = 60.0
 
         while self._running:
+            connected = False
             try:
-                self._run_once()
+                connected = self._run_once()
+                # _run_once 正常结束意味着连接断开
             except Exception as e:
                 import traceback
                 log.warning(f"执行引擎异常: {e}\n{traceback.format_exc()}")
                 self._stats["errors"] += 1
-                time.sleep(retry_delay)
+
+            if connected:
+                retry_delay = 1.0  # 连接成功，重置退避
+            else:
                 retry_delay = min(retry_delay * 2, max_retry_delay)
 
-    def _run_once(self):
-        """单次连接运行"""
-        # 建立独立下单连接
-        # 依据：天勤官方文档，insert_order 需在 wait_update 循环中调用
-        # 优先使用 SIMNOW 仿真账户（若配置了 SIMNOW 凭据）
+            time.sleep(retry_delay)
+
+    def _run_once(self) -> bool:
+        """单次连接运行
+
+        依据：tqsdk-official-strategies SKILL.md 第 4.5 节
+        _try_connect() 已内置完整三级降级链 (SIMNOW → TqKq → TqSim)，
+        若全部失败返回 None，表示网络层已完全不可用。
+
+        Returns:
+            bool: True = 本次成功建立过连接，False = 所有方案均失败
+        """
         self.api = self._try_connect()
         if self.api is None:
-            from tqsdk import TqSim
-            log.warning("无法建立 TqKq 连接，降级到 TqSim 本地模拟")
-            self.api = TqApi(account=TqSim(), auth=TqAuth(TQ_USER, TQ_PASS))
-            log.info("⚠️ 下单连接已建立 (TqSim 本地模拟)")
+            log.error("⚠️ 所有连接方案均失败（SIMNOW/TqKq/TqSim），等待后重试")
+            return False
 
         last_check_time = 0
         last_pos_check_time = 0
@@ -378,6 +407,8 @@ class TradeExecutor:
         except Exception:
             pass
         self.api = None
+
+        return True  # 本次连接曾成功建立，标记为连接型退出（非启动失败）
 
     # ------------------------------------------------------------------
     # 进场信号检查
