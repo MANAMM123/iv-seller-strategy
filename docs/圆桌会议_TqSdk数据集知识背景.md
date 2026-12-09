@@ -176,11 +176,89 @@
 | 历史 IV 数据集生成受限 | ⚠️ **部分推翻**：`KeyError('symbol1')` 的根因是**订阅方式错误**而非功能不支持——一次订阅 `[期权,标的]` 两个合约（`get_kline_serial([sym, und], ...)`）即可生成真实 IV 曲线（详见《做空波动率溢价_真实数据取数实操》）。仅"回测模式"多合约仍受限，实时/模拟可用 |
 | `query_atm_options` 参数签名 | ✅ 实测修正：无 `expired` 参数，需 `underlying_price`/`price_level`/`option_class` 等必填参数 |
 
+### 关键代码规范修正（实操踩坑记录，TqSdk 3.10.6）
+
+> 来源：《做空波动率溢价_真实数据取数实操》第二节 + 《待验证项答疑_商品期权权限与数据边界》，2026-12-09 实测。
+> 这四条是"官方文档没细说、但实操必踩"的规范，直接决定数据正确性与策略信号真伪。
+
+**坑 1：`query_atm_options` 参数签名变了**
+
+旧版只传标的即可，3.10.6 版必须传四个位置参数：
+
+```python
+TqApi.query_atm_options(
+    underlying_symbol, underlying_price, price_level,
+    option_class, exercise_year=None, exercise_month=None, ...
+)
+
+# ✅ 正确
+spot = api.get_quote("DCE.m2701").last_price
+calls = api.query_atm_options("DCE.m2701", spot, 3, "CALL")  # price_level=3 档
+puts  = api.query_atm_options("DCE.m2701", spot, 3, "PUT")
+
+# ❌ 错误：没有 expired 参数 → TypeError: missing 3 required positional arguments
+api.query_atm_options("DCE.m2701", expired=False)
+```
+
+**坑 2：`OPTION_IMPV` / `OPTION_GREEKS` 的 `KeyError('symbol1')`**
+
+这是本节原判"IV 无法计算"的根因，实操已攻克。函数要求 DataFrame 里同时有期权与标的两列价格（`symbol1`），必须**一次订阅两个合约**：
+
+```python
+from tqsdk.ta import OPTION_IMPV, OPTION_GREEKS
+
+quote = api.get_quote("DCE.m2701-C-3050")
+# ✅ 正确：一次订阅 [期权, 标的]，DataFrame 带 symbol1 列（close=期权, close1=标的）
+kl = api.get_kline_serial(["DCE.m2701-C-3050", "DCE.m2701"], 86400, 30)
+api.wait_update()
+iv = OPTION_IMPV(kl, quote, 0.025)['impv'].dropna()   # 隐含波动率（小数，×100 才是百分比）
+g  = OPTION_GREEKS(kl, quote, 0.025)                   # delta/gamma/theta/vega
+
+# ❌ 错误：分开订阅 → OPTION_IMPV 内部找不到 symbol1 → KeyError
+ok = api.get_kline_serial("DCE.m2701-C-3050", 86400, 30)
+uk = api.get_kline_serial("DCE.m2701", 86400, 30)
+OPTION_IMPV(ok, quote, 0.025)  # KeyError('symbol1')
+```
+
+校验：`'symbol1' in kl.columns` 为 True。此规范对广期所 GFEX 期权同样适用。
+
+**坑 3：历史波动率不要重复开方**
+
+```python
+from tqsdk.tafunc import get_his_volatility
+hv = get_his_volatility(uk, quote)  # 返回 float，已是波动率口径（本次=0.1574）
+# 不要再 sqrt()！
+```
+
+**坑 4：算 IV 分位前必须过滤空 K 线（致命，会扭曲信号）**
+
+请求长历史（如 8000 根）时，期权合约上市前的空行 `datetime=0`，`OPTION_IMPV` 会对这些空数据区也算出一个 IV，污染序列：
+
+| 口径 | IV 序列 | 当前 IV 分位 |
+|------|---------|-------------|
+| ❌ 未过滤 | 7993 个（虚假） | 98.9%（误判为极度高估） |
+| ✅ `datetime>0` 过滤后 | 208 个（真实） | 58.2%（中性偏上） |
+
+```python
+kl = api.get_kline_serial([sym, und], 86400, 8000); api.wait_update()
+klv = kl[kl['datetime'] > 0].reset_index(drop=True)   # ⚠️ 必须先过滤
+iv = OPTION_IMPV(klv, q, 0.025)['impv'].dropna()
+pct = (iv < float(iv.iloc[-1])).sum() / len(iv) * 100  # 真实分位
+```
+
+1 年期 IV 分位免费账户够用（豆粕 208 个有效交易日）；3 年期需 `DataDownloader` 落库拼接连续 IV。
+
+**坑 5：`wait_update` 用 `deadline` 防阻塞**
+
+```python
+api.wait_update(deadline=time.time() + N)  # 避免合约无推送时无限等待
+```
+
 ### 免费账户权限边界（重要）
 
 - ✅ 可取：期货/期权 **Quote 快照**（这是 K 线/Tick 的前提）、合约列表、期权链元数据
 - ⚠️ 受限：部分交易所（CFFEX）期权实时行情 GraphQL 拒绝、Quote 超时；历史 K 线的 `wait_update` 在无推送时阻塞（须带 `deadline` 超时参数）
-- 💡 应对：用 `wait_update(deadline=time.time()+N)` 避免死等；IV 计算需多合约 K 线对齐（`'symbol1'` 列），改用实时/落库方案绕开回测限制
+- 💡 应对：用 `wait_update(deadline=time.time()+N)` 避免死等；IV 计算的多合约 K 线构造、`symbol1` 列、空 K 线过滤等规范见上节「关键代码规范修正」；回测模式多合约仍受限，实时/模拟可用
 
 ### 下一步（可继续深化）
 
